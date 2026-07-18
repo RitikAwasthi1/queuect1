@@ -1,4 +1,4 @@
-package org.ritik.queuectl;
+package org.navneet.queuectl;
 
 import java.io.BufferedReader;
 import java.io.IOException;
