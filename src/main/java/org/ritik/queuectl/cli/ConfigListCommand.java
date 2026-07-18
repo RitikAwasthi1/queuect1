@@ -1,6 +1,6 @@
-package org.navneet.queuectl.cli;
+package org.ritik.queuectl.cli;
 
-import org.navneet.queuectl.ConfigRepository;
+import org.ritik.queuectl.ConfigRepository;
 import picocli.CommandLine.Command;
 
 import java.util.LinkedHashMap;

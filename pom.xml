@@ -4,7 +4,7 @@
          xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>org.navneet</groupId>
+    <groupId>org.ritik</groupId>
     <artifactId>queuectl</artifactId>
     <version>1.0.0</version>
     <packaging>jar</packaging>
@@ -15,7 +15,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <picocli.version>4.7.6</picocli.version>
         <sqlite.version>3.42.0.0</sqlite.version>
-        <main.class>org.navneet.queuectl.Main</main.class>
+        <main.class>org.ritik.queuectl.Main</main.class>
     </properties>
 
     <dependencies>

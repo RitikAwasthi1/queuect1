@@ -1,4 +1,4 @@
-package org.navneet.queuectl;
+package org.ritik.queuectl;
 
 public enum JobState {
     PENDING,

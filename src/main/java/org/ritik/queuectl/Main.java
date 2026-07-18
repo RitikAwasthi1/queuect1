@@ -1,6 +1,6 @@
-package org.navneet.queuectl;
+package org.ritik.queuectl;
 
-import org.navneet.queuectl.cli.*;
+import org.ritik.queuectl.cli.*;
 import picocli.CommandLine;
 import picocli.CommandLine.Command;
 

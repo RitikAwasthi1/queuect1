@@ -1,7 +1,7 @@
-package org.navneet.queuectl.cli;
+package org.ritik.queuectl.cli;
 
-import org.navneet.queuectl.WorkerFlag;
-import org.navneet.queuectl.WorkerStopFlag;
+import org.ritik.queuectl.WorkerFlag;
+import org.ritik.queuectl.WorkerStopFlag;
 import picocli.CommandLine.Command;
 
 @Command(

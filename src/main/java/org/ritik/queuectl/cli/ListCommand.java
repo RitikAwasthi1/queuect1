@@ -1,9 +1,9 @@
-package org.navneet.queuectl.cli;
+package org.ritik.queuectl.cli;
 
-import org.navneet.queuectl.Job;
-import org.navneet.queuectl.JobRepository;
-import org.navneet.queuectl.JobState;
-import org.navneet.queuectl.JobTablePrinter;
+import org.ritik.queuectl.Job;
+import org.ritik.queuectl.JobRepository;
+import org.ritik.queuectl.JobState;
+import org.ritik.queuectl.JobTablePrinter;
 import picocli.CommandLine.Command;
 import picocli.CommandLine.Option;
 

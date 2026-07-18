@@ -1,4 +1,4 @@
-package org.navneet.queuectl;
+package org.ritik.queuectl;
 
 import java.sql.Connection;
 import java.sql.PreparedStatement;

@@ -1,19 +1,18 @@
-package org.navneet.queuectl;
+package org.ritik.queuectl;
 
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 
 /**
- * A simple file-based marker used to signal, across separate CLI invocations
- * (separate JVM processes), that a "queuectl worker start" process is
- * currently running in some terminal. "queuectl status" and
- * "queuectl worker stop" both read this to know whether workers are active.
+ * Companion to WorkerFlag. "queuectl worker start" runs in the foreground of
+ * one terminal and polls for this file's existence. "queuectl worker stop",
+ * run from a different terminal, creates it to request a graceful shutdown.
  */
-public class WorkerFlag {
+public class WorkerStopFlag {
 
     private static final Path FLAG_PATH = Path.of(
-            System.getProperty("queuectl.workerFlag", "worker.flag"));
+            System.getProperty("queuectl.stopFlag", "worker.stop"));
 
     public static void create() {
         try {
@@ -21,7 +20,7 @@ public class WorkerFlag {
                 Files.createFile(FLAG_PATH);
             }
         } catch (IOException e) {
-            throw new RuntimeException("Unable to create worker flag.", e);
+            throw new RuntimeException("Unable to create worker stop flag.", e);
         }
     }
 
@@ -29,7 +28,7 @@ public class WorkerFlag {
         try {
             Files.deleteIfExists(FLAG_PATH);
         } catch (IOException e) {
-            throw new RuntimeException("Unable to remove worker flag.", e);
+            throw new RuntimeException("Unable to remove worker stop flag.", e);
         }
     }
 

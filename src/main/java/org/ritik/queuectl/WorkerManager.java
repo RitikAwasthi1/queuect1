@@ -1,4 +1,4 @@
-package org.navneet.queuectl;
+package org.ritik.queuectl;
 
 import java.util.ArrayList;
 import java.util.List;

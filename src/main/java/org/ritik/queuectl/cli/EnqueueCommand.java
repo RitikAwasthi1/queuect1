@@ -1,9 +1,9 @@
-package org.navneet.queuectl.cli;
+package org.ritik.queuectl.cli;
 
-import org.navneet.queuectl.ConfigRepository;
-import org.navneet.queuectl.Job;
-import org.navneet.queuectl.JobRepository;
-import org.navneet.queuectl.JsonUtil;
+import org.ritik.queuectl.ConfigRepository;
+import org.ritik.queuectl.Job;
+import org.ritik.queuectl.JobRepository;
+import org.ritik.queuectl.JsonUtil;
 import picocli.CommandLine.Command;
 import picocli.CommandLine.Parameters;
 

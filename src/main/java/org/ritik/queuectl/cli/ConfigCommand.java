@@ -1,4 +1,4 @@
-package org.navneet.queuectl.cli;
+package org.ritik.queuectl.cli;
 
 import picocli.CommandLine.Command;
 
